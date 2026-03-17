@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>eShop</title>
+  <link rel="stylesheet" href="style(1).css">
+</head>
+<body>
+
+  <header>
+    <span class="logo">eShop</span>
+    <button class="btn-create" id="openModalBtn">create Product</button>
+  </header>
+
+  <div class="overlay" id="overlay">
+    <div class="modal">
+      <div class="modal-header">
+        <span>Create product</span>
+        <button class="close-btn" id="closeModalBtn">&#x2715;</button>
+      </div>
+      <div class="modal-body">
+        <form id="productForm" novalidate>
+
+          <div class="form-group">
+            <label for="title">Title:</label>
+            <input type="text" id="title" name="title">
+            <span class="error" id="titleError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="description">Description:</label>
+            <textarea id="description" name="description"></textarea>
+            <span class="error" id="descriptionError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="price">Price:</label>
+            <input type="number" id="price" name="price" min="0">
+            <span class="error" id="priceError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="discount">Discount:</label>
+            <input type="number" id="discount" name="discount" min="0">
+            <span class="error" id="discountError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="instock">In stock:</label>
+            <input type="number" id="instock" name="instock" min="0">
+            <span class="error" id="instockError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="brand">Brand:</label>
+            <input type="text" id="brand" name="brand">
+          </div>
+
+          <div class="form-group">
+            <label for="category">Category:</label>
+            <select id="category" name="category">
+              <option value="Smartphones">Smartphones</option>
+              <option value="Laptops">Laptops</option>
+              <option value="Fragrances">Fragrances</option>
+              <option value="Tablets">Tablets</option>
+              <option value="Accessories">Accessories</option>
+            </select>
+            <span class="error" id="categoryError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="picture">Link to picture:</label>
+            <input type="text" id="picture" name="picture">
+            <span class="error" id="pictureError"></span>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn-save">Save Product</button>
+          </div>
+
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
